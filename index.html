@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Under The Same Sky</title>
+<meta name="theme-color" content="#070b24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="moon" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="mute" class="icon-btn" aria-label="เปิด/ปิดเสียง">🔊</button>
+
+<main>
+  <!-- SCENE 1 : INTRO -->
+  <section class="scene active" id="s1">
+    <h1>Under<br>The Same Sky</h1>
+    <p class="sub">สวัสดีปีใหม่นะที่รัก ✨<br>มีของขวัญเล็กๆ รออยู่ใต้ท้องฟ้าเดียวกันนี้</p>
+    <button class="btn" id="start">เริ่มต้น</button>
+  </section>
+
+  <!-- SCENE 2 : GIFT BOX -->
+  <section class="scene" id="s2">
+    <p class="hint" id="giftHint">แตะกล่องของขวัญเลย 🎁</p>
+    <div class="stage">
+      <div class="gift" id="gift">
+        <div class="f b in"></div>
+        <div class="f b fr"></div><div class="f b bk"></div><div class="f b l"></div><div class="f b r"></div>
+        <div class="lid">
+          <div class="f s fr"></div><div class="f s bk"></div><div class="f s l"></div><div class="f s r"></div>
+          <div class="f t"></div>
+        </div>
+      </div>
+      <div class="beam"></div>
+    </div>
+    <button class="btn hide" id="toLetter">ไปที่จดหมาย 💌</button>
+  </section>
+
+  <!-- SCENE 3 : LOVE LETTER -->
+  <section class="scene" id="s3">
+    <div class="envStage" id="envStage">
+      <p class="hint" id="envHint">แตะซองจดหมายเพื่อเปิด 💌</p>
+      <div class="env" id="env">
+        <div class="eb"></div>
+        <div class="ep"></div>
+        <div class="ef"></div>
+        <div class="efl"></div>
+        <div class="seal">💗</div>
+      </div>
+    </div>
+    <div class="reader" id="reader">
+      <div class="paper" id="paper">
+        <div id="lines"></div>
+        <button class="btn hide" id="finalBtn">กดตรงนี้สิอ้วน</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 4 : FINAL SURPRISE -->
+  <section class="scene" id="s4">
+    <h2 class="big">อยู่ด้วยกันไปนานๆน้าา 🤍</h2>
+    <button class="btn ghost" id="reread">กลับไปอ่านจดหมายอีกครั้ง 💌</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
